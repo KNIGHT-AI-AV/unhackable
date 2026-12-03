@@ -8,7 +8,7 @@ A one-page website with a single folder of super secure secrets. Hover it and it
 
 Built entirely in PHP, on purpose. The stylesheet is a PHP file. The JavaScript is a PHP file. The robots.txt is a PHP file. Every star in the sky is picked by PHP, one at a time.
 
-Live: https://unhackable.up.railway.app
+Live: https://unhackable.knightaiav.com/
 
 ## What is in the box
 
@@ -28,7 +28,7 @@ Then open http://localhost:8080.
 
 ## Stack
 
-PHP 8.5 on Apache. No framework, no Composer, no build step. It runs anywhere that runs a Dockerfile; the live one is on Railway.
+PHP 8.5 on Apache. No framework, no Composer, no build step. It runs anywhere that runs a Dockerfile. The live demo is served by Cloudflare.
 
 ## License
 
